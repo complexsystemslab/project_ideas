@@ -30,6 +30,10 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 
 Can agents have goals in agentic systems and multi-agent generative systems? This project will quantify goals and link them to generalization.
 
+### AI for Maths
+
+- [Solving hard problems in 🧮 maths using AI](https://github.com/neelsoumya/pnp-crowdsourcing-ai)
+
 ### Foundation models for artificial life
 
 Foundation models for artificial life.
