@@ -26,6 +26,14 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 - Find evidence of goal drift in reasoning traces
 - What does competence look like for DSL/first order logic systems
 
+- Multi-agent systems solving ARC
+- Goal drift in systems solving ARC
+
+- Agent A believes the task is about colour transformations.
+- Agent B believes it is about geometrical transformations.
+- Agent C believes it is about object identity.
+Initially, all three have the same ultimate objective: solve the puzzle.
+
 ### Goal directedness in agents and multi-agent generative systems
 
 Can agents have goals in agentic systems and multi-agent generative systems? This project will quantify goals and link them to generalization.
