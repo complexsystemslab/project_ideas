@@ -27,12 +27,34 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 - What does competence look like for DSL/first order logic systems
 
 - Multi-agent systems solving ARC
-- Goal drift in systems solving ARC
+- _Goal drift in systems solving ARC_
 
 - Agent A believes the task is about colour transformations.
 - Agent B believes it is about geometrical transformations.
 - Agent C believes it is about object identity.
+
 Initially, all three have the same ultimate objective: solve the puzzle.
+
+During communication, Agent B argues that geometrical reasoning is more fundamental and proposes a new objective:
+Construct a general theory of geometrical transformations that explains this and related tasks.
+
+Agent A adopts this perspective. Agent C initially disagrees but subsequently incorporates the geometrical representation into its own reasoning.
+
+The system gradually converges on a shared objective that is not identical to the original one.
+
+There is an important distinction here:
+
+> The agents have not necessarily become less intelligent. They may have collectively developed a more sophisticated representation of the problem.
+
+> But their collective behaviour may have become less aligned with the original task.
+
+Research question: Can goal drift propagate through communication between otherwise independently competent agents?
+
+You could investigate:
+- Whether more persuasive agents exert disproportionate influence.
+- Whether agents with higher apparent competence cause other agents to adopt their objectives.
+- Whether consensus increases or decreases objective fidelity.
+- Whether minority agents can prevent collective drift.
 
 ### Goal directedness in agents and multi-agent generative systems
 
