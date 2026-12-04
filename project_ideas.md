@@ -22,7 +22,7 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 
 - Look at competence performance in other [tasks](https://neelsoumya.github.io/science_outreach/materials/competence_vs_performance.html)
 
-- Mutate tasks
+- Mutate tasks/different ways to probe competence
 - Find evidence of goal drift in reasoning traces
 - What does competence look like for DSL/first order logic systems
 
