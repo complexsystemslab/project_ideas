@@ -25,6 +25,7 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 - Mutate tasks/different ways to probe competence
 - Find evidence of goal drift in reasoning traces
 - What does competence look like for DSL/first order logic systems
+- Competence performance for latest Astra models etc. and agent-writes-code (programmatic world model) given that they have achieved 100% on ARC-AGI-3 
 
 - *Multi-agent systems solving ARC*
 
