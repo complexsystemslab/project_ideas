@@ -25,7 +25,8 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 - Mutate tasks/different ways to probe competence
 - Find evidence of goal drift in reasoning traces
 - What does competence look like for DSL/first order logic systems
-- Competence performance for latest Astra models etc. and agent-writes-code (programmatic world model) given that they have achieved 100% on ARC-AGI-3 
+- Competence performance for latest Astra models etc. and agent-writes-code (programmatic world model) given that they have achieved 100% on ARC-AGI-3
+  > _programmatic world model_ Instead of guessing transitions purely in natural language, top agents use the model to write and refine executable code (a symbolic world model) that predicts how grid objects behave when clicked or moved, testing hypotheses against actual game feedback.
 
 - *Multi-agent systems solving ARC*
 
@@ -57,6 +58,8 @@ You could investigate:
 - Whether agents with higher apparent competence cause other agents to adopt their objectives.
 - Whether consensus increases or decreases objective fidelity.
 - Whether minority agents can prevent collective drift.
+
+- other ideas with [Cole Robertson](https://robertsononai.substack.com/p/do-language-models-learn-to-build)
 
 ## Competence versus performance in language-guided navigation
 
