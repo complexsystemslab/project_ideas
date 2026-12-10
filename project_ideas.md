@@ -1128,6 +1128,8 @@ We can also apply large language models to reasoning in math problems.
 
 This will be a collaboration with Mikel Bober-Irizar and Kiril Bikov.
 
+[ArXiv preprint with Mikel and Soumya](https://arxiv.org/pdf/2402.03507)
+
 
 <!--
 ### Project idea 10: Machine learning applied to hydrologic data and disease models
