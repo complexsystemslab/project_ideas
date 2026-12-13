@@ -67,6 +67,8 @@ You could investigate:
 - Build: Extend the procedural world in the [notebooks](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_attribute_extraction.ipynb) and [here](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_drone_navigation.ipynb) and [here](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_gps_vision_fusion.ipynb) with controlled look-alike buildings that differ in exactly one attribute, plus attribute-swap minimal pairs. Measure per-attribute and binding accuracy (competence) and compare with mission success and false-arrival rate (performance).
 - Contribution: a diagnostic benchmark showing when high task success hides missing understanding.
 
+- [Do Vision-Language Models Understand 3D Scenes or Just Catalogue Objects?](https://arxiv.org/abs/2605.20448)
+ 
 
 ### Goal directedness in agents and multi-agent generative systems
 
