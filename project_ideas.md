@@ -68,6 +68,7 @@ You could investigate:
 - Contribution: a diagnostic benchmark showing when high task success hides missing understanding.
 
 - [Do Vision-Language Models Understand 3D Scenes or Just Catalogue Objects?](https://arxiv.org/abs/2605.20448)
+- [3D Vision Language Models (3D-VLM)](https://n3d-vlm.github.io/)
  
 
 ### Goal directedness in agents and multi-agent generative systems
