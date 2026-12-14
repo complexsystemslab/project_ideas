@@ -63,6 +63,7 @@ You could investigate:
 
 ## Competence versus performance in language-guided navigation
 
+- Use LLMs, reasoning models and vision language models (VLMs) for 🤖 robot navigation
 - Question: Do vision-language models bind attributes correctly ("red roof, green car" versus "green roof, red car"), or do they exploit shortcuts that only work when distractors are easy?
 - [Paper with benchmark datasets](https://personalpages.surrey.ac.uk/w.wang/papers/Yuan%20et%20al_TMM_2025.pdf)
 - Build: Extend the procedural world in the [notebooks](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_attribute_extraction.ipynb) and [here](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_drone_navigation.ipynb) and [here](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_gps_vision_fusion.ipynb) with controlled look-alike buildings that differ in exactly one attribute, plus attribute-swap minimal pairs. Measure per-attribute and binding accuracy (competence) and compare with mission success and false-arrival rate (performance).
