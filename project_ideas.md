@@ -64,8 +64,10 @@ You could investigate:
 ## Competence versus performance in language-guided navigation
 
 - Question: Do vision-language models bind attributes correctly ("red roof, green car" versus "green roof, red car"), or do they exploit shortcuts that only work when distractors are easy?
+- [Paper with benchmark datasets](https://personalpages.surrey.ac.uk/w.wang/papers/Yuan%20et%20al_TMM_2025.pdf)
 - Build: Extend the procedural world in the [notebooks](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_attribute_extraction.ipynb) and [here](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_drone_navigation.ipynb) and [here](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_gps_vision_fusion.ipynb) with controlled look-alike buildings that differ in exactly one attribute, plus attribute-swap minimal pairs. Measure per-attribute and binding accuracy (competence) and compare with mission success and false-arrival rate (performance).
 - Contribution: a diagnostic benchmark showing when high task success hides missing understanding.
+- This is an explainable AI approach which will interrogate the reasoning model
 
 - [Do Vision-Language Models Understand 3D Scenes or Just Catalogue Objects?](https://arxiv.org/abs/2605.20448)
 - [3D Vision Language Models (3D-VLM)](https://n3d-vlm.github.io/)
