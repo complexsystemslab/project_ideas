@@ -61,6 +61,8 @@ You could investigate:
 
 - other ideas with [Cole Robertson](https://robertsononai.substack.com/p/do-language-models-learn-to-build)
 
+
+<!--
 ## Competence versus performance in language-guided navigation
 
 - Use LLMs, reasoning models and vision language models (VLMs) for 🤖 robot navigation
@@ -76,6 +78,7 @@ You could investigate:
 
 - This will lead to a publication in a NeurIPS conference or workshop 
 
+-->
 
 ### Goal directedness in agents and multi-agent generative systems
 
