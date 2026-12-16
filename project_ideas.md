@@ -74,7 +74,6 @@ You could investigate:
 - [Do Vision-Language Models Understand 3D Scenes or Just Catalogue Objects?](https://arxiv.org/abs/2605.20448)
 - [3D Vision Language Models (3D-VLM)](https://n3d-vlm.github.io/)
 
-- Later in the project we will look at integrating other sensors
 - This will lead to a publication in a NeurIPS conference or workshop 
 
 
