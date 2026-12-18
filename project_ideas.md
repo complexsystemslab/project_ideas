@@ -80,6 +80,10 @@ You could investigate:
 
 -->
 
+### AI for automatic air traffic control management 
+
+- AI for automatic air traffic control management 
+
 ### Goal directedness in agents and multi-agent generative systems
 
 Can agents have goals in agentic systems and multi-agent generative systems? This project will quantify goals and link them to generalization.
