@@ -20,6 +20,8 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 
 - [Science of studying diverse intelligences](https://www.pnas.org/doi/10.1073/pnas.2637877123)
 - Studying LLMs as a new species
+- Studying intelligence in other species (such as cephalopods)
+- Atlas of intelligence project
 
 ### Competence performance
 
