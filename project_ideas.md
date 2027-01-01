@@ -23,6 +23,12 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 - Studying intelligence in other species (such as cephalopods)
 - Atlas of intelligence project
 
+Marta Halina and Murray Shahnahan have both written about [`octopuses and LLMs are like conscious exotica`](https://www.sciencedirect.com/science/article/abs/pii/S1369848617301796)
+
+Ted Chiang talks about a human interacting with a fictional alien. In this story the human finds himself conversing with the alien and slowly begins thinking like it. She then realizes that the alien does not think linearly like us (past, present and then future) but experiences all of time and space together.
+
+
+
 ### Competence performance
 
 - Look at competence performance in [VLA models](https://neelsoumya.github.io/teaching_robots_navigation/LLM_robots.html#vision-language-action-vla-models)
