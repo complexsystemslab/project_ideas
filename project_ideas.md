@@ -27,7 +27,19 @@ Marta Halina and Murray Shahnahan have both written about [`octopuses and LLMs a
 
 Ted Chiang talks about a human interacting with a fictional alien. In this story the human finds himself conversing with the alien and slowly begins thinking like it. She then realizes that the alien does not think linearly like us (past, present and then future) but experiences all of time and space together.
 
+- LLMs as exotic kinds of intelligence
 
+- Intelligence lies on a spectrum and may be deliberately underpecified and difficult to define [Ref XX]
+
+- What is understanding and intelligence?
+
+- How can we probe these in diverse systems (including humans)?
+
+- Implications for AI safety and AI deployed in real world critical applications (healthcare, autonomous robots, etc.)
+
+- [Science of diverse intelligence paper](https://www.pnas.org/doi/10.1073/pnas.2637877123)
+
+cite murray shanahan paper and pnas paper foster and ref therein
 
 ### Competence performance
 
