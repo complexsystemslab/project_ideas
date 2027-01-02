@@ -46,6 +46,7 @@ Ted Chiang talks about a human interacting with a fictional alien. In this story
 - [Murray Shahnahan paper on simulacra as conscious exotica](https://arxiv.org/html/2402.12422v2)
   
 - Is data all we need (Rich Sutton essay Bitter Lessons) to have reasoning and intelligence?
+- is it fair to compare and ask a 🐧 , a 🦈 a 🙉  and a human to climb a tree? 🌳 
 
 ### Competence performance
 
