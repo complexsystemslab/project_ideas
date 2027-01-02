@@ -23,13 +23,17 @@ I work in explainable AI (xAI) and unconventional approaches to AI. I work at th
 - Studying intelligence in other species (such as cephalopods)
 - Atlas of intelligence project
 
-Marta Halina and Murray Shahnahan have both written about [`octopuses and LLMs are like conscious exotica`](https://www.sciencedirect.com/science/article/abs/pii/S1369848617301796)
+Marta Halina and Murray Shahnahan have both written about [`octopuses and LLMs are like conscious exotica`](https://www.sciencedirect.com/science/article/abs/pii/S1369848617301796) and [full text here](https://drive.google.com/file/d/1uN1Rkf2SAThzjNv09GS8Qp_JM5niVKZV/view)
 
 Ted Chiang talks about a human interacting with a fictional alien. In this story the human finds himself conversing with the alien and slowly begins thinking like it. She then realizes that the alien does not think linearly like us (past, present and then future) but experiences all of time and space together.
 
+
+- read essay [here](https://neelsoumya.github.io/science_outreach/materials/competence_vs_performance.html)
 - LLMs as exotic kinds of intelligence
 
-- Intelligence lies on a spectrum and may be deliberately underpecified and difficult to define [Ref XX]
+- Intelligence lies on a spectrum
+
+- it may be deliberately underspecified and difficult to define [On `not` defining cognition](https://link.springer.com/article/10.1007/s11229-017-1454-4)
 
 - What is understanding and intelligence?
 
@@ -39,7 +43,7 @@ Ted Chiang talks about a human interacting with a fictional alien. In this story
 
 - [Science of diverse intelligence paper](https://www.pnas.org/doi/10.1073/pnas.2637877123)
 
-cite murray shanahan paper and pnas paper foster and ref therein
+- [Murray Shahnahan paper on simulacra as conscious exotica](https://arxiv.org/html/2402.12422v2)
 
 ### Competence performance
 
