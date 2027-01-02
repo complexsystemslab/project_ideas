@@ -44,6 +44,8 @@ Ted Chiang talks about a human interacting with a fictional alien. In this story
 - [Science of diverse intelligence paper](https://www.pnas.org/doi/10.1073/pnas.2637877123)
 
 - [Murray Shahnahan paper on simulacra as conscious exotica](https://arxiv.org/html/2402.12422v2)
+  
+- Is data all we need (Rich Sutton essay Bitter Lessons) to have reasoning and intelligence?
 
 ### Competence performance
 
